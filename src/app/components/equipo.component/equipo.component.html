@@ -1,0 +1,18 @@
+<div>
+  <img src={{dataequipo.equipo.imagen}} alt="" style="width: 200px; height: 200px;">
+  <h1>{{dataequipo.equipo.nombre}}</h1>
+  <p>{{dataequipo.equipo.descripcion}}</p>
+</div>
+
+<div>
+  <h1>Plantilla</h1>
+  <hr>
+  <div>
+    @for(j of dataequipo.jugadores; track j){
+      <div>
+        <img src={{j.imagen}} alt="" style="width: 200px; height: 200px;">
+        <h1>{{j.nombre}}</h1>
+      </div>
+    }
+  </div>
+</div>
